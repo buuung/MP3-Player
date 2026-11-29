@@ -2101,7 +2101,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Headphone amp: TPA6132A2, gain -6dB (G0=G1=GND).\nR33/R34 10k + internal 26.4k input: DAC 2.1Vrms -> ~0.58Vrms out (about 10mW @ 32ohm).\nAUDIO_EN (GPIO2) low = PCM5102A soft-mute + amp shutdown. R35 keeps it muted during boot."
+	(text "Headphone amp: TPA6132A2, gain -6dB (G0=G1=GND), single-ended input via C29/C30, INx+ = GND.\nDAC full scale 2.1Vrms -> ~1.03Vrms out, amp clips above ~0.84Vrms @ 32ohm:\nlimit firmware max volume to about 75% (-2.5dB).\nAUDIO_EN (GPIO2) low = PCM5102A soft-mute + amp shutdown. R35 keeps it muted during boot."
 		(exclude_from_sim no)
 		(at 172.72 101.6 0)
 		(effects
@@ -5941,85 +5941,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 179.07 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "946d863f-d215-4f33-8577-c3adb632b875")
-		(property "Reference" "R34"
-			(at 179.07 68.072 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 179.07 69.088 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 179.07 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08ea412e-587f-4def-a0c4-300554cc7623")
-		)
-		(pin "2"
-			(uuid "551bda8a-71e6-4f45-892d-fa795ca19e78")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
-					(reference "R34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 154.94 60.96 0)
 		(unit 1)
@@ -7220,85 +7141,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 179.07 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca29ae72-5e24-45ea-a718-53363d379722")
-		(property "Reference" "R33"
-			(at 179.07 60.452 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 179.07 61.468 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 179.07 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e8ac9c5-fa75-4e86-a128-8bf2aacc1ba5")
-		)
-		(pin "2"
-			(uuid "dc0f4911-8572-4eb3-992c-a7b5a86a00e5")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 133.35 86.36 0)
 		(unit 1)
@@ -8116,5 +7958,25 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 175.26 60.96) (xy 182.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7878be86-2e05-49b7-8a85-7885714c9d34")
+	)
+	(wire
+		(pts
+			(xy 175.26 68.58) (xy 182.88 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d610f8e7-69e3-4b47-a6b1-c5e43fdd592f")
 	)
 )
