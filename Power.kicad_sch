@@ -3596,12 +3596,6 @@
 		(uuid "5e980128-5e9e-4106-a64e-668f3654da60")
 	)
 	(junction
-		(at 81.28 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e9d8417-d692-4f8d-b117-fdab1244e808")
-	)
-	(junction
 		(at 87.63 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3632,16 +3626,16 @@
 		(uuid "9299f6f5-363c-4ca7-9dd8-ab9e595b86d4")
 	)
 	(junction
-		(at 203.2 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c405e59-1121-4ee6-993f-85f37c51c2cd")
-	)
-	(junction
 		(at 143.51 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e101585-029b-4b46-ad95-6a02ce62142f")
+	)
+	(junction
+		(at 203.2 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b632264e-39a7-478d-93c2-e33f9a5fd776")
 	)
 	(junction
 		(at 250.19 69.85)
@@ -4465,13 +4459,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 49.53) (xy 203.2 50.8)
+			(xy 203.2 50.8) (xy 203.2 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dfb223dc-f54d-4a2c-b889-b92f2b4551e3")
+		(uuid "e0002b9e-f653-4388-b448-b34d8b1f27e4")
 	)
 	(wire
 		(pts
@@ -4595,7 +4589,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 50.8) (xy 203.2 52.07)
+			(xy 203.2 49.53) (xy 203.2 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6582,85 +6576,6 @@
 			(project "MP3-Player"
 				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/be0d0e2a-d4cb-4add-bd8f-d1c034effe93"
 					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 203.2 50.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "493e8512-f510-4e25-8f0f-05bdc16dccc0")
-		(property "Reference" "#FLG03"
-			(at 201.295 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 199.39 50.7999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 203.2 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6c9f8c3-12fa-444d-8606-62464a4011bc")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/be0d0e2a-d4cb-4add-bd8f-d1c034effe93"
-					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -9026,6 +8941,85 @@
 			(project "MP3-Player"
 				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/be0d0e2a-d4cb-4add-bd8f-d1c034effe93"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 203.2 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b4ca925-dd09-4b7d-b160-3e18f408cb50")
+		(property "Reference" "#FLG03"
+			(at 201.295 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 199.39 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8faf6954-8f48-47ea-99c4-276e49426cac")
+		)
+		(instances
+			(project "MP3-Player"
+				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/be0d0e2a-d4cb-4add-bd8f-d1c034effe93"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
