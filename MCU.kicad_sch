@@ -3472,6 +3472,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 134.62) (xy 168.91 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d8fa2d-e600-4ca2-b67e-c205cfcaf57a")
+	)
+	(wire
+		(pts
 			(xy 102.87 205.74) (xy 109.22 205.74)
 		)
 		(stroke
@@ -3861,6 +3871,30 @@
 		(uuid "1764925f-586a-4c06-b8bf-bac43e2acdd8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 179.0313 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "AUDIO_EN"
+		(shape input)
+		(at 168.91 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "253e31bf-c99f-4166-85ac-73da904e5d2b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.9667 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,40 +7799,6 @@
 					(reference "R19")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 160.02 134.62) (xy 168.91 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3d8fa2d-e600-4ca2-b67e-c205cfcaf57a")
-	)
-	(global_label "AUDIO_EN"
-		(shape output)
-		(at 168.91 134.62 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a2f55630-4678-4aac-81b1-d266312ff549")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.41 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
