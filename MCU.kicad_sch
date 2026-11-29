@@ -2631,10 +2631,6 @@
 		(uuid "2c58179c-263e-4b18-afad-6d93b2c39eed")
 	)
 	(no_connect
-		(at 160.02 134.62)
-		(uuid "2ce2eed7-8335-49bb-a416-acc64bcf9f97")
-	)
-	(no_connect
 		(at 68.58 180.34)
 		(uuid "438af103-2567-4fbc-9db3-27d40764efcb")
 	)
@@ -6372,7 +6368,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
 			(at 156.21 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6978,7 +6974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7769,6 +7765,40 @@
 					(reference "R19")
 					(unit 1)
 				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 160.02 134.62) (xy 168.91 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d8fa2d-e600-4ca2-b67e-c205cfcaf57a")
+	)
+	(global_label "AUDIO_EN"
+		(shape output)
+		(at 168.91 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2f55630-4678-4aac-81b1-d266312ff549")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.41 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
