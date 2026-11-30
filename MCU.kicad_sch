@@ -2631,10 +2631,6 @@
 		(uuid "2c58179c-263e-4b18-afad-6d93b2c39eed")
 	)
 	(no_connect
-		(at 160.02 134.62)
-		(uuid "2ce2eed7-8335-49bb-a416-acc64bcf9f97")
-	)
-	(no_connect
 		(at 68.58 180.34)
 		(uuid "438af103-2567-4fbc-9db3-27d40764efcb")
 	)
@@ -2673,10 +2669,6 @@
 	(no_connect
 		(at 115.57 236.22)
 		(uuid "78b9592b-ac59-442c-86c1-c814f770fec4")
-	)
-	(no_connect
-		(at 68.58 132.08)
-		(uuid "7b4e15f3-3fef-4a3f-a86b-375455a3443d")
 	)
 	(no_connect
 		(at 115.57 241.3)
@@ -2773,6 +2765,16 @@
 			(type default)
 		)
 		(uuid "0d8dd3f8-f058-4158-ab82-68fce9f4cdd7")
+	)
+	(wire
+		(pts
+			(xy 68.58 132.08) (xy 57.15 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e3e0cea-2493-4f07-80f6-828d329aef58")
 	)
 	(wire
 		(pts
@@ -3476,6 +3478,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 134.62) (xy 168.91 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d8fa2d-e600-4ca2-b67e-c205cfcaf57a")
+	)
+	(wire
+		(pts
 			(xy 102.87 205.74) (xy 109.22 205.74)
 		)
 		(stroke
@@ -3876,6 +3888,30 @@
 			)
 		)
 	)
+	(global_label "AUDIO_EN"
+		(shape input)
+		(at 168.91 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "253e31bf-c99f-4166-85ac-73da904e5d2b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.9667 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "I2S_LCK"
 		(shape input)
 		(at 168.91 142.24 0)
@@ -3996,7 +4032,7 @@
 			)
 		)
 	)
-	(global_label "BTN_VOL_DN"
+	(global_label "ENC_B"
 		(shape input)
 		(at 168.91 172.72 0)
 		(fields_autoplaced yes)
@@ -4140,6 +4176,30 @@
 			)
 		)
 	)
+	(global_label "BTN_MUTE"
+		(shape input)
+		(at 57.15 132.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae1438d0-9138-4c39-ad0a-1167c053887f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.3958 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "EPD_DC"
 		(shape input)
 		(at 168.91 152.4 0)
@@ -4236,7 +4296,7 @@
 			)
 		)
 	)
-	(global_label "BTN_VOL_UP"
+	(global_label "ENC_A"
 		(shape input)
 		(at 168.91 170.18 0)
 		(fields_autoplaced yes)
@@ -6372,7 +6432,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
 			(at 156.21 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6978,7 +7038,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
