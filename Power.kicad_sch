@@ -3999,7 +3999,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 105.41) (xy 220.98 105.41)
+			(xy 195.58 101.6) (xy 220.98 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4299,7 +4299,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 67.31) (xy 195.58 105.41)
+			(xy 195.58 67.31) (xy 195.58 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4309,7 +4309,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 105.41) (xy 220.98 96.52)
+			(xy 220.98 101.6) (xy 220.98 96.52)
 		)
 		(stroke
 			(width 0)
@@ -8725,7 +8725,7 @@
 				)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "2k"
 			(at 222.504 45.212 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10485,7 +10485,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "532610271"
 			(at 264.16 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10496,7 +10496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
 			(at 261.62 80.01 0)
 			(hide yes)
 			(show_name no)
