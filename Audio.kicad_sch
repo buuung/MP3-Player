@@ -2143,12 +2143,6 @@
 		(uuid "122983b0-8090-4d99-b4ed-857b3ea8ed59")
 	)
 	(junction
-		(at 77.47 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2978da89-ba5e-441c-a418-52f477479c22")
-	)
-	(junction
 		(at 107.95 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2183,6 +2177,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92f8aabf-fa8e-460d-a5fa-0718f81a40a3")
+	)
+	(junction
+		(at 92.71 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9adf70b8-e073-4083-9aa0-0437df9a7eb6")
 	)
 	(junction
 		(at 200.66 76.2)
@@ -2249,16 +2249,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb4470fc-32c3-4261-8763-ca0a7d60f73b")
-	)
-	(wire
-		(pts
-			(xy 99.06 67.31) (xy 106.68 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00cbc0e8-13d0-4946-a5b4-f37fc7657420")
 	)
 	(wire
 		(pts
@@ -2379,16 +2369,6 @@
 			(type default)
 		)
 		(uuid "28ce1439-ed63-4deb-9dc8-74e908e731ec")
-	)
-	(wire
-		(pts
-			(xy 63.5 20.32) (xy 66.04 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30205edb-9df1-429a-b9e7-60b722e5b46a")
 	)
 	(wire
 		(pts
@@ -2522,6 +2502,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 67.31) (xy 92.71 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "631de959-4e49-4d3f-83f4-72c347569bd5")
+	)
+	(wire
+		(pts
 			(xy 165.1 34.29) (xy 165.1 48.26)
 		)
 		(stroke
@@ -2579,6 +2569,16 @@
 			(type default)
 		)
 		(uuid "6e0fd850-953c-428f-8fdd-35f5e83f3502")
+	)
+	(wire
+		(pts
+			(xy 92.71 67.31) (xy 106.68 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fb69f72-cae1-41bc-aeb2-920375c81ffb")
 	)
 	(wire
 		(pts
@@ -2729,16 +2729,6 @@
 			(type default)
 		)
 		(uuid "96bb3e09-c8c5-4a96-839b-b5f0af7e1654")
-	)
-	(wire
-		(pts
-			(xy 53.34 20.32) (xy 55.88 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96ebb781-10a1-4db7-a090-e0b22bc37ac5")
 	)
 	(wire
 		(pts
@@ -3210,16 +3200,6 @@
 		)
 		(uuid "fc8eefc7-784f-4528-b67b-bf84d37f4e6b")
 	)
-	(wire
-		(pts
-			(xy 73.66 20.32) (xy 77.47 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe0c4077-d9f5-4c77-9048-74d28af253ab")
-	)
 	(label "DAC_L"
 		(at 167.64 60.96 180)
 		(effects
@@ -3324,6 +3304,30 @@
 			)
 		)
 	)
+	(global_label "AUDIO_EN"
+		(shape input)
+		(at 91.44 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23d234fc-6fed-4c81-947f-ad1290f70852")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.94 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "I2S_DIN"
 		(shape input)
 		(at 72.39 52.07 180)
@@ -3385,30 +3389,6 @@
 		(uuid "894a1882-761f-4a28-ba89-6f0b42370068")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 61.8453 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "AUDIO_EN"
-		(shape input)
-		(at 99.06 67.31 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9d53aace-6d7d-4ba0-b226-85f0a2571e80")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.56 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3967,97 +3947,6 @@
 			(project "MP3-Player"
 				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
 					(reference "#PWR067")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 59.69 20.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "288ec078-1ca5-474f-a51c-b9db0fafc081")
-		(property "Reference" "D13"
-			(at 58.1025 13.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 58.1025 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 59.69 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 59.69 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 59.69 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f7b64ddb-78a3-448a-86ba-698bdadcabdb")
-		)
-		(pin "1"
-			(uuid "5c9ffd24-2f24-4426-990d-c76475d1d136")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
-					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -5635,6 +5524,87 @@
 			(project "MP3-Player"
 				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
 					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 92.71 71.12 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f438bb6-deff-4734-8fa3-48ad3eee7050")
+		(property "Reference" "R30"
+			(at 99.06 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 96.52 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 90.932 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 92.71 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41233b55-e335-4415-812f-05cb10c54b6c")
+		)
+		(pin "2"
+			(uuid "504f3548-a036-4581-843f-ab46f04388ca")
+		)
+		(instances
+			(project "MP3-Player"
+				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7238,86 +7208,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 69.85 20.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc0e392e-0f3c-4a86-99cc-1e5e1fe61025")
-		(property "Reference" "R30"
-			(at 69.85 13.97 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "1K"
-			(at 69.85 16.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 69.85 22.098 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 69.85 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f12720d5-1969-4283-85ce-000e3e65bd52")
-		)
-		(pin "2"
-			(uuid "bc04dcf7-3f79-47c7-aeb1-4b1eb639ea6b")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 226.06 49.53 0)
 		(unit 1)
@@ -8050,85 +7940,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 53.34 20.32 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd9b1cfe-d8e5-4823-b35d-78e6ea4f8367")
-		(property "Reference" "#PWR047"
-			(at 46.99 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 49.53 20.3199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2a2a169-d364-4cf2-98ff-ab924d2f459d")
-		)
-		(instances
-			(project "MP3-Player"
-				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 154.94 57.15 0)
 		(unit 1)
@@ -8292,6 +8103,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 92.71 78.74 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec0f6bd6-9764-4db3-bef7-8d72d7067b68")
+		(property "Reference" "D13"
+			(at 97.79 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "YLED0603YG"
+			(at 95.25 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6f719637-61ed-4cc2-8e32-c4910bb87a10")
+		)
+		(pin "1"
+			(uuid "a95c87de-c9ab-4f46-9ecf-d2107eb3c392")
+		)
+		(instances
+			(project "MP3-Player"
+				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 93.98 27.94 0)
 		(unit 1)
@@ -8364,6 +8266,83 @@
 			(project "MP3-Player"
 				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc89f1da-6266-4426-9eb3-9560a8c38740")
+		(property "Reference" "#PWR047"
+			(at 92.71 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a8de39a-c594-4dfb-b0d5-25ff9907e205")
+		)
+		(instances
+			(project "MP3-Player"
+				(path "/acc849f0-3d84-4ef5-a714-bfbfe8fb2c31/07dead39-00f0-4282-b769-5d154f2ac731"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
