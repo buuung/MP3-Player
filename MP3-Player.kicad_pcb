@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -30674,16 +30673,43 @@
 		(layer "Edge.Cuts")
 		(uuid "25c985af-8df1-4b8e-af84-f92f8b9da181")
 	)
-	(gr_rect
-		(start 136.9 90)
-		(end 169.5 140.12)
-		(stroke
-			(width 0.1)
-			(type default)
+	(via
+		(at 139 139)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "39a14d5e-0092-4ed6-bdfc-1a6f9dec5598")
+	)
+	(zone
+		(layers "F.Cu" "User.1")
+		(uuid "f49e3e71-8711-4763-8cad-d870292198a4")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
 		)
-		(fill no)
-		(layer "User.1")
-		(uuid "803d53aa-2ac3-4f90-a272-7a222e5ab20c")
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "/Audio/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 136.5 90.38) (xy 169.1 90.38) (xy 169.1 140.5) (xy 136.5 140.5)
+			)
+		)
 	)
 	(embedded_fonts no)
 )
