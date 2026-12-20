@@ -154,7 +154,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_1TS009xxxx-xxxx-xxxx_6x6x5mm"
 		(layer "F.Cu")
 		(uuid "034c5243-b4e1-49bb-932a-85097380448f")
-		(at 174.15 93.65)
+		(at 174.05 103.35)
 		(descr "tactile push button, 6x6mm, height=5mm, 12V 50mA, https://datasheet.lcsc.com/lcsc/1811151231_HYP--Hongyuan-Precision-1TS009A-1800-5000-CT_C319409.pdf")
 		(tags "tact sw push 6mm silicone rubber")
 		(property "Reference" "SW5"
@@ -1598,11 +1598,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "09985d94-d377-4214-9885-3e8c7cc8459e")
-		(at 176.33 115.83)
+		(at 180.08 115.83 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R45"
-			(at 0 -1.43 0)
+			(at 0 -1.43 180)
 			(layer "F.SilkS")
 			(uuid "77b0fd64-a28f-420a-b368-3178f9cd156f")
 			(effects
@@ -1613,7 +1613,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 0)
+			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "f5ae6378-0b24-452e-a685-94bbc20ff597")
 			(effects
@@ -1624,7 +1624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "349d18ed-1ef6-481f-862d-46a4456a00c6")
@@ -1635,7 +1635,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f9f1bfbf-3587-4bc0-809d-0a29fc7d0494")
@@ -1646,7 +1646,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "bbc00671-2628-4403-acb0-69cc87c62ff6")
@@ -1712,7 +1712,7 @@
 			(uuid "1027ed09-5995-4deb-b7c4-9dbb05b82b87")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "3b5e0aab-8a78-4749-a0e9-b57c7eec3ae9")
 			(effects
@@ -1723,7 +1723,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 180)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1732,7 +1732,7 @@
 			(uuid "6848d5b7-d43f-4d0f-bda7-3a72e6078864")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 180)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3753,7 +3753,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0f8e687b-3685-4087-bdae-836dba451807")
-		(at 179.33 107.83 270)
+		(at 179.33 94.83 270)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C46"
@@ -4543,7 +4543,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_1TS009xxxx-xxxx-xxxx_6x6x5mm"
 		(layer "F.Cu")
 		(uuid "185dc444-9648-47dd-9240-7078b6ffb3eb")
-		(at 174.15 100.75)
+		(at 174.05 112.95)
 		(descr "tactile push button, 6x6mm, height=5mm, 12V 50mA, https://datasheet.lcsc.com/lcsc/1811151231_HYP--Hongyuan-Precision-1TS009A-1800-5000-CT_C319409.pdf")
 		(tags "tact sw push 6mm silicone rubber")
 		(property "Reference" "SW6"
@@ -18761,11 +18761,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "974ee4dd-2a25-4d7d-9fdd-d6843951d916")
-		(at 179.33 101.33 270)
+		(at 178.08 108.08)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C45"
-			(at 0 -1.43 270)
+			(at 0 -1.43)
 			(layer "F.SilkS")
 			(uuid "e9d422d4-3c61-4720-aa4d-3d709bd4dcf2")
 			(effects
@@ -18776,7 +18776,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.43 270)
+			(at 0 1.43)
 			(layer "F.Fab")
 			(uuid "5b28bb87-4e20-4b14-9ec2-207a0d3e6527")
 			(effects
@@ -18787,7 +18787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8c53f273-b39a-45e1-be1b-827824fbfddf")
@@ -18798,7 +18798,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f2a6c148-a4b8-4d58-be26-28c923f648a8")
@@ -18809,7 +18809,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0bcb04e0-3d50-4f2c-bdba-42a68ac49d13")
@@ -18875,7 +18875,7 @@
 			(uuid "108d7adb-6a8d-4edd-b0ad-1594e3e91651")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(uuid "1a5de7f9-e5e5-46ff-9e65-344f3154cd51")
 			(effects
@@ -18886,7 +18886,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 270)
+			(at -0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18895,7 +18895,7 @@
 			(uuid "84528751-1838-4d30-bed3-583f7eba65e8")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 270)
+			(at 0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20134,7 +20134,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_1TS009xxxx-xxxx-xxxx_6x6x5mm"
 		(layer "F.Cu")
 		(uuid "ad10c643-8548-44f8-a316-d026d9c62046")
-		(at 174.15 107.85)
+		(at 174.05 93.75)
 		(descr "tactile push button, 6x6mm, height=5mm, 12V 50mA, https://datasheet.lcsc.com/lcsc/1811151231_HYP--Hongyuan-Precision-1TS009A-1800-5000-CT_C319409.pdf")
 		(tags "tact sw push 6mm silicone rubber")
 		(property "Reference" "SW7"
@@ -23433,11 +23433,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ce8cca91-35af-40d7-8bd8-44b9a4984e36")
-		(at 179.33 94.83 270)
+		(at 177.33 98.33)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C44"
-			(at 0 -1.43 270)
+			(at 0 -1.43)
 			(layer "F.SilkS")
 			(uuid "279e6961-e0ca-4791-89a4-f5dbc9c12c13")
 			(effects
@@ -23448,7 +23448,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.43 270)
+			(at 0 1.43)
 			(layer "F.Fab")
 			(uuid "8e8301da-4c44-4976-9beb-dec0a39a577b")
 			(effects
@@ -23459,7 +23459,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f10b607-fddc-4739-b57c-522bf5bb3823")
@@ -23470,7 +23470,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19d6a5f1-a726-43c1-8acc-cfcfedbdb090")
@@ -23481,7 +23481,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f80c5907-5e97-457a-997d-87c9895d0413")
@@ -23547,7 +23547,7 @@
 			(uuid "587ca342-f56e-4ae7-bde2-e3fa8cb7b1ec")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(uuid "d3004d07-9568-4505-8947-23a522099067")
 			(effects
@@ -23558,7 +23558,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 270)
+			(at -0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23567,7 +23567,7 @@
 			(uuid "18f82d70-6988-435c-97ea-ac1c813770f7")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 270)
+			(at 0.775 0)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24539,11 +24539,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e15119db-4bb7-4147-9293-f84a75f3d403")
-		(at 179.58 115.83)
+		(at 179.33 113.33 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C43"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "d2e9b9c3-3ab0-4c11-af3f-9fd82af361eb")
 			(effects
@@ -24554,7 +24554,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "655ba8f3-7633-4e09-9ef9-81c202c9bebf")
 			(effects
@@ -24565,7 +24565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7b7df464-7e07-4a24-ba2e-8d8a0bc687e7")
@@ -24576,7 +24576,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fe8e2855-110f-43ce-800f-889e46cda218")
@@ -24587,7 +24587,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9428752a-ce5a-4644-a0c5-341813604f13")
@@ -24653,7 +24653,7 @@
 			(uuid "9cfd80d2-13da-4bd5-b4da-93611b3c1aff")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "074174d9-d23c-4d31-9976-2836db75d128")
 			(effects
@@ -24664,7 +24664,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24673,7 +24673,7 @@
 			(uuid "ee20fffb-3b21-4b49-bd6e-230d3a6e34b0")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25171,11 +25171,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e71c251f-24cf-479f-bac1-a7f3cdeba391")
-		(at 179.33 91.58 270)
+		(at 174.08 98.33)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R46"
-			(at 0 -1.43 270)
+			(at 0 -1.43)
 			(layer "F.SilkS")
 			(uuid "43d18ee8-ff55-4b80-8716-854ae71a8cf4")
 			(effects
@@ -25186,7 +25186,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 270)
+			(at 0 1.43)
 			(layer "F.Fab")
 			(uuid "df7d5e14-e4fe-48ac-918f-8e58540c44d7")
 			(effects
@@ -25197,7 +25197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c9ca86e6-a5f3-4781-ae77-9f8ac829865b")
@@ -25208,7 +25208,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6c008ab-32f6-4fce-bdd9-55c3d57a1606")
@@ -25219,7 +25219,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5ff9944f-1ca3-46b4-a02d-4c0b1ddc0fb0")
@@ -25285,7 +25285,7 @@
 			(uuid "92ec9d6a-accc-4221-9426-16f44487dcf8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(uuid "ca6c970b-5479-4605-86a0-70b58fe775a2")
 			(effects
@@ -25296,7 +25296,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25305,7 +25305,7 @@
 			(uuid "c9259ead-e174-4bbb-94a8-e9e80a90db4e")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -26842,11 +26842,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ecea7911-1799-4360-8861-2ed6a485d9e1")
-		(at 179.33 98.08 270)
+		(at 174.83 108.08)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R47"
-			(at 0 -1.43 270)
+			(at 0 -1.43)
 			(layer "F.SilkS")
 			(uuid "9bb01e0f-570f-4bfa-84c2-820df03b12a5")
 			(effects
@@ -26857,7 +26857,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 270)
+			(at 0 1.43)
 			(layer "F.Fab")
 			(uuid "ac1ffc43-a342-4478-a861-eef6326343a4")
 			(effects
@@ -26868,7 +26868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "84a9a70c-7cb0-4dd2-aada-2216abfd8509")
@@ -26879,7 +26879,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "57cbc133-1aea-4201-8320-23de6ed8c473")
@@ -26890,7 +26890,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "05e18c5d-f00f-40d4-8179-82e2c58fb82f")
@@ -26956,7 +26956,7 @@
 			(uuid "3105cf7d-b5bf-4f99-9a29-7a5730a94d25")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(uuid "d6e5ad27-e982-4998-82cd-1bc0b4c8f311")
 			(effects
@@ -26967,7 +26967,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -26976,7 +26976,7 @@
 			(uuid "e99d9b62-974e-40fe-975f-6c91c4b469fd")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27723,7 +27723,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f4df4c0b-bb75-455f-a0e9-db313d13323f")
-		(at 179.33 104.58 270)
+		(at 179.33 91.58 270)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R48"
@@ -30350,11 +30350,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "fe0ebf0f-6447-4a45-9986-3c85e3a8d275")
-		(at 170.58 115.08 90)
+		(at 170.58 122.08 270)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C42"
-			(at 0 -1.43 90)
+			(at 0 -1.43 270)
 			(layer "F.SilkS")
 			(uuid "f6dd0a33-3fdd-499b-9a51-ce7018a51b81")
 			(effects
@@ -30365,7 +30365,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 0 1.43 90)
+			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "8d92b489-b296-47e0-a674-57046e854c94")
 			(effects
@@ -30376,7 +30376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9fcf0797-6e2a-4e26-91cf-040641a9c52b")
@@ -30387,7 +30387,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ed37281f-1fae-49ce-8bf3-caa5cf4d4004")
@@ -30398,7 +30398,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c787a799-6718-4763-8f08-dd0bb1739f41")
@@ -30464,7 +30464,7 @@
 			(uuid "b92703fa-948b-4a8f-96f6-5b89e2f0b930")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "d3723775-b8db-4cf3-9408-691112165460")
 			(effects
@@ -30475,7 +30475,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 90)
+			(at -0.775 0 270)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30484,7 +30484,7 @@
 			(uuid "5a21e465-1485-42f6-b185-b6395b541619")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 90)
+			(at 0.775 0 270)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
